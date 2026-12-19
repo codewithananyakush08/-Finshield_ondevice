@@ -38,3 +38,11 @@ finshield-ondevice/
 │       ├── engine/             # analyzer.js (ML + URL + PDF), ocrEngine.js
 │       └── utils/              # alertCard.js (WhatsApp/PNG/1930 summary)
 └── .gitignore
+
+## Install as Mobile / Desktop App (Offline PWA)
+FinShield works as an installable Offline-First Progressive Web App on **https://finshield-ondevice.vercel.app**:
+
+- **Android (Chrome):** Open the live URL $\rightarrow$ tap **⋮ (Menu)** $\rightarrow$ **Install app / Add to Home screen**.
+- **iPhone (Safari):** Open the live URL $\rightarrow$ tap **Share (`↑`)** $\rightarrow$ **Add to Home Screen**.
+- **Laptop (Chrome / Edge):** Click the **Install** icon on the right side of the address bar (or use the **Install App** button in the header).
+- **Offline Use:** After the first load, the Service Worker caches the app, AI weights, and 20 languages so scanning continues even with mobile data/Wi-Fi turned off.
