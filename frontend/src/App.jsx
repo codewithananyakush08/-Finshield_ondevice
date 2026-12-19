@@ -27,6 +27,7 @@ import {
   Wifi,
   WifiOff,
   X,
+  Menu,
 } from "lucide-react";
 import HeroIllustration from "./components/HeroIllustration";
 import {
@@ -149,6 +150,7 @@ export default function App() {
   const [showBanksModal, setShowBanksModal] = useState(false);
   const [showGuideModal, setShowGuideModal] = useState(false);
   const [showReportModal, setShowReportModal] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [bankQuery, setBankQuery] = useState("");
   const [copiedAlert, setCopiedAlert] = useState(false);
   const [copiedReport, setCopiedReport] = useState(false);
@@ -412,8 +414,40 @@ export default function App() {
             >
               Start Scanning
             </button>
+<button
+  type="button"
+  onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+  aria-label="Open Mobile Menu"
+  className="md:hidden p-2 rounded-lg border border-slate-700 text-slate-200 hover:border-emerald-400"
+>
+  {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+</button>
+
           </div>
         </div>
+        {mobileMenuOpen && (
+  <div className="md:hidden border-t border-slate-800 bg-[#07111A] px-6 py-4 space-y-3 text-sm font-semibold">
+    <button type="button" onClick={() => { window.scrollTo({ top: 0, behavior: "smooth" }); setMobileMenuOpen(false); }} className="block w-full text-left text-emerald-400">
+      Home
+    </button>
+    <button type="button" onClick={() => { scannerRef.current?.scrollIntoView({ behavior: "smooth" }); setMobileMenuOpen(false); }} className="block w-full text-left text-slate-200">
+      Dashboard &amp; Scanner
+    </button>
+    <button type="button" onClick={() => { featuresRef.current?.scrollIntoView({ behavior: "smooth" }); setMobileMenuOpen(false); }} className="block w-full text-left text-slate-200">
+      Features &amp; Ratings
+    </button>
+    <button type="button" onClick={() => { setShowBanksModal(true); setMobileMenuOpen(false); }} className="block w-full text-left text-slate-200">
+      Official Banks &amp; 1930
+    </button>
+    <button type="button" onClick={() => { setShowGuideModal(true); setMobileMenuOpen(false); }} className="block w-full text-left text-slate-200">
+      Learn More
+    </button>
+    <button type="button" onClick={() => { handleInstallApp(); setMobileMenuOpen(false); }} className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs">
+      <Smartphone className="w-4 h-4" />
+      Install App ({isOnline ? "On-Device Ready" : "Offline"})
+    </button>
+  </div>
+)}
       </header>
 
       {/* 2. HERO SECTION (WebGuard + CYBERA Style) */}
