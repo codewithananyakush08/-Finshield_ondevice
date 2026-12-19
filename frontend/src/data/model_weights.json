@@ -1,0 +1,5074 @@
+{
+  "model_type": "TF-IDF (1,2-gram) + Logistic Regression (On-Device)",
+  "metrics": {
+    "accuracy": 84.62,
+    "precision": 83.33,
+    "recall": 83.33,
+    "confusion_matrix": [
+      [
+        6,
+        1
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "dataset_size": 50
+  },
+  "intercept": -0.073071,
+  "features": {
+    "congratulations": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "your": {
+      "idf": 1.71295,
+      "weight": -0.603096
+    },
+    "instant": {
+      "idf": 2.852384,
+      "weight": 0.344644
+    },
+    "loan": {
+      "idf": 1.242946,
+      "weight": 0.302706
+    },
+    "of": {
+      "idf": 3.140066,
+      "weight": -0.071302
+    },
+    "rs": {
+      "idf": 1.936093,
+      "weight": 0.606639
+    },
+    "50": {
+      "idf": 3.322388,
+      "weight": 0.32336
+    },
+    "000": {
+      "idf": 2.53393,
+      "weight": 0.506606
+    },
+    "is": {
+      "idf": 2.366876,
+      "weight": -0.2993
+    },
+    "approved": {
+      "idf": 3.322388,
+      "weight": 0.154755
+    },
+    "without": {
+      "idf": 3.833213,
+      "weight": 0.190683
+    },
+    "cibil": {
+      "idf": 3.322388,
+      "weight": 0.320218
+    },
+    "check": {
+      "idf": 2.985915,
+      "weight": -0.002034
+    },
+    "download": {
+      "idf": 3.140066,
+      "weight": 0.210011
+    },
+    "app": {
+      "idf": 2.734601,
+      "weight": -0.158771
+    },
+    "http": {
+      "idf": 2.446919,
+      "weight": 0.668097
+    },
+    "fastcash": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "demo": {
+      "idf": 2.446919,
+      "weight": 0.674156
+    },
+    "xyz": {
+      "idf": 3.322388,
+      "weight": 0.331278
+    },
+    "apk": {
+      "idf": 2.734601,
+      "weight": 0.618703
+    },
+    "congratulations your": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "your instant": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "instant loan": {
+      "idf": 3.833213,
+      "weight": 0.175449
+    },
+    "loan of": {
+      "idf": 3.833213,
+      "weight": 0.189361
+    },
+    "of rs": {
+      "idf": 3.322388,
+      "weight": -0.000791
+    },
+    "rs 50": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "50 000": {
+      "idf": 3.545531,
+      "weight": 0.26949
+    },
+    "000 is": {
+      "idf": 3.833213,
+      "weight": 0.189361
+    },
+    "is approved": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "approved without": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "without cibil": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "cibil check": {
+      "idf": 3.833213,
+      "weight": 0.195976
+    },
+    "check download": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "download app": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "app http": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "http fastcash": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "fastcash demo": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "demo xyz": {
+      "idf": 3.322388,
+      "weight": 0.331278
+    },
+    "xyz loan": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "loan apk": {
+      "idf": 4.238678,
+      "weight": 0.103643
+    },
+    "bina": {
+      "idf": 3.140066,
+      "weight": 0.473606
+    },
+    "kagaz": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "2": {
+      "idf": 3.140066,
+      "weight": 0.392158
+    },
+    "minute": {
+      "idf": 3.833213,
+      "weight": 0.189874
+    },
+    "mein": {
+      "idf": 3.140066,
+      "weight": 0.236196
+    },
+    "1": {
+      "idf": 3.322388,
+      "weight": 0.320417
+    },
+    "lakh": {
+      "idf": 3.322388,
+      "weight": 0.347723
+    },
+    "payein": {
+      "idf": 3.545531,
+      "weight": 0.258535
+    },
+    "abhi": {
+      "idf": 3.833213,
+      "weight": 0.189381
+    },
+    "click": {
+      "idf": 3.322388,
+      "weight": 0.430578
+    },
+    "karein": {
+      "idf": 3.140066,
+      "weight": 0.226552
+    },
+    "bit": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "ly": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "99": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "bina kagaz": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "kagaz bina": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "bina cibil": {
+      "idf": 3.545531,
+      "weight": 0.255031
+    },
+    "cibil 2": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "2 minute": {
+      "idf": 3.833213,
+      "weight": 0.189874
+    },
+    "minute mein": {
+      "idf": 3.833213,
+      "weight": 0.189874
+    },
+    "mein 1": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "1 lakh": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "lakh loan": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "loan payein": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "payein abhi": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "abhi click": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "click karein": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "karein bit": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "bit ly": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "ly demo": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "demo loan": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "loan 99": {
+      "idf": 4.238678,
+      "weight": 0.096895
+    },
+    "urgent": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "pm": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "mudra": {
+      "idf": 3.545531,
+      "weight": 0.112053
+    },
+    "00": {
+      "idf": 3.833213,
+      "weight": 0.184101
+    },
+    "sanctioned": {
+      "idf": 3.833213,
+      "weight": 0.208308
+    },
+    "pay": {
+      "idf": 3.322388,
+      "weight": 0.185129
+    },
+    "499": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "processing": {
+      "idf": 3.545531,
+      "weight": 0.072737
+    },
+    "fee": {
+      "idf": 2.985915,
+      "weight": 0.301821
+    },
+    "via": {
+      "idf": 3.545531,
+      "weight": 0.111536
+    },
+    "upi": {
+      "idf": 2.985915,
+      "weight": 0.169234
+    },
+    "to": {
+      "idf": 2.53393,
+      "weight": 0.187298
+    },
+    "release": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "funds": {
+      "idf": 3.833213,
+      "weight": -0.00658
+    },
+    "immediately": {
+      "idf": 3.833213,
+      "weight": 0.214673
+    },
+    "urgent your": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "your pm": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "pm mudra": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "mudra loan": {
+      "idf": 3.833213,
+      "weight": 0.214673
+    },
+    "rs 2": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "2 00": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "00 000": {
+      "idf": 3.833213,
+      "weight": 0.184101
+    },
+    "is sanctioned": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "sanctioned pay": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "pay rs": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "rs 499": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "499 processing": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "processing fee": {
+      "idf": 3.833213,
+      "weight": -0.015901
+    },
+    "fee via": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "via upi": {
+      "idf": 3.833213,
+      "weight": 0.208308
+    },
+    "upi to": {
+      "idf": 3.833213,
+      "weight": 0.208308
+    },
+    "to release": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "release funds": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "funds immediately": {
+      "idf": 4.238678,
+      "weight": 0.105748
+    },
+    "cash": {
+      "idf": 3.322388,
+      "weight": 0.318064
+    },
+    "upto": {
+      "idf": 3.833213,
+      "weight": 0.190929
+    },
+    "80000": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "in": {
+      "idf": 2.985915,
+      "weight": 0.150098
+    },
+    "5": {
+      "idf": 3.545531,
+      "weight": 0.071665
+    },
+    "mins": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "zero": {
+      "idf": 3.545531,
+      "weight": 0.266385
+    },
+    "interest": {
+      "idf": 3.140066,
+      "weight": -0.094474
+    },
+    "for": {
+      "idf": 2.159237,
+      "weight": -0.651735
+    },
+    "first": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "month": {
+      "idf": 3.833213,
+      "weight": -0.012184
+    },
+    "install": {
+      "idf": 3.545531,
+      "weight": 0.058047
+    },
+    "now": {
+      "idf": 3.545531,
+      "weight": 0.367744
+    },
+    "rupee": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "top": {
+      "idf": 3.833213,
+      "weight": 0.178982
+    },
+    "instant cash": {
+      "idf": 3.833213,
+      "weight": 0.196777
+    },
+    "cash loan": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "loan upto": {
+      "idf": 3.833213,
+      "weight": 0.190929
+    },
+    "upto 80000": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "80000 in": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "in 5": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "5 mins": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "mins zero": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "zero interest": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "interest for": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "for first": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "first month": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "month install": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "install apk": {
+      "idf": 3.545531,
+      "weight": 0.058047
+    },
+    "apk now": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "now http": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "http rupee": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "rupee now": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "now demo": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "demo top": {
+      "idf": 3.833213,
+      "weight": 0.178982
+    },
+    "top app": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "app apk": {
+      "idf": 4.238678,
+      "weight": 0.097043
+    },
+    "aapka": {
+      "idf": 3.833213,
+      "weight": 0.191887
+    },
+    "75": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "ka": {
+      "idf": 3.545531,
+      "weight": 0.088675
+    },
+    "personal": {
+      "idf": 2.985915,
+      "weight": -0.153067
+    },
+    "approve": {
+      "idf": 3.833213,
+      "weight": 0.196788
+    },
+    "ho": {
+      "idf": 3.140066,
+      "weight": 0.074416
+    },
+    "gaya": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "hai": {
+      "idf": 3.140066,
+      "weight": 0.074416
+    },
+    "charge": {
+      "idf": 3.545531,
+      "weight": 0.271549
+    },
+    "999": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "pehle": {
+      "idf": 3.545531,
+      "weight": 0.07296
+    },
+    "bhejein": {
+      "idf": 3.545531,
+      "weight": 0.272059
+    },
+    "aur": {
+      "idf": 3.322388,
+      "weight": 0.329346
+    },
+    "turant": {
+      "idf": 3.545531,
+      "weight": 0.270241
+    },
+    "paise": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "aapka rs": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "rs 75": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "75 000": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "000 ka": {
+      "idf": 3.833213,
+      "weight": 0.190413
+    },
+    "ka personal": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "personal loan": {
+      "idf": 3.140066,
+      "weight": -0.071117
+    },
+    "loan approve": {
+      "idf": 3.833213,
+      "weight": 0.196788
+    },
+    "approve ho": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "ho gaya": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "gaya hai": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "hai processing": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "processing charge": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "charge rs": {
+      "idf": 3.833213,
+      "weight": 0.19771
+    },
+    "rs 999": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "999 pehle": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "pehle bhejein": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "bhejein aur": {
+      "idf": 3.833213,
+      "weight": 0.191887
+    },
+    "aur turant": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "turant paise": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "paise payein": {
+      "idf": 4.238678,
+      "weight": 0.104541
+    },
+    "last": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "chance": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "pre": {
+      "idf": 3.833213,
+      "weight": 0.0031
+    },
+    "offer": {
+      "idf": 3.322388,
+      "weight": 0.357495
+    },
+    "expires": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "10": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "minutes": {
+      "idf": 3.833213,
+      "weight": 0.18075
+    },
+    "verify": {
+      "idf": 3.545531,
+      "weight": 0.093613
+    },
+    "aadhaar": {
+      "idf": 3.545531,
+      "weight": 0.293261
+    },
+    "and": {
+      "idf": 3.140066,
+      "weight": 0.256143
+    },
+    "pan": {
+      "idf": 3.833213,
+      "weight": 0.201276
+    },
+    "on": {
+      "idf": 2.985915,
+      "weight": -0.154428
+    },
+    "sbi": {
+      "idf": 3.545531,
+      "weight": -0.256755
+    },
+    "kyc": {
+      "idf": 3.322388,
+      "weight": 0.298651
+    },
+    "last chance": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "chance pre": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "pre approved": {
+      "idf": 3.833213,
+      "weight": 0.0031
+    },
+    "approved loan": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "loan offer": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "offer expires": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "expires in": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "in 10": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "10 minutes": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "minutes verify": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "verify aadhaar": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "aadhaar and": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "and pan": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "pan on": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "on http": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "http sbi": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "sbi kyc": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "kyc demo": {
+      "idf": 4.238678,
+      "weight": 0.109504
+    },
+    "no": {
+      "idf": 2.985915,
+      "weight": 0.164247
+    },
+    "documents": {
+      "idf": 3.322388,
+      "weight": -0.157486
+    },
+    "required": {
+      "idf": 3.833213,
+      "weight": 0.016531
+    },
+    "guaranteed": {
+      "idf": 3.833213,
+      "weight": 0.231172
+    },
+    "approval": {
+      "idf": 3.833213,
+      "weight": 0.231172
+    },
+    "even": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "with": {
+      "idf": 2.985915,
+      "weight": -0.255155
+    },
+    "low": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "credit": {
+      "idf": 3.322388,
+      "weight": 0.035539
+    },
+    "score": {
+      "idf": 3.545531,
+      "weight": 0.094698
+    },
+    "whatsapp": {
+      "idf": 3.322388,
+      "weight": 0.186773
+    },
+    "otp": {
+      "idf": 3.545531,
+      "weight": 0.140825
+    },
+    "98xxxxxx01": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "no documents": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "documents required": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "required guaranteed": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "guaranteed loan": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "loan approval": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "approval even": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "even with": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "with low": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "low credit": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "credit score": {
+      "idf": 3.833213,
+      "weight": 0.016531
+    },
+    "score whatsapp": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "whatsapp your": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "your otp": {
+      "idf": 3.833213,
+      "weight": 0.027836
+    },
+    "otp and": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "and aadhaar": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "aadhaar to": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "to 98xxxxxx01": {
+      "idf": 4.238678,
+      "weight": 0.135075
+    },
+    "dear": {
+      "idf": 3.545531,
+      "weight": -0.072523
+    },
+    "customer": {
+      "idf": 3.833213,
+      "weight": 0.024337
+    },
+    "hdfc": {
+      "idf": 3.833213,
+      "weight": 0.024337
+    },
+    "limit": {
+      "idf": 3.833213,
+      "weight": 0.015936
+    },
+    "5l": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "ready": {
+      "idf": 3.545531,
+      "weight": -0.089146
+    },
+    "hdfc1oan": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "claim": {
+      "idf": 3.545531,
+      "weight": 0.269676
+    },
+    "before": {
+      "idf": 3.545531,
+      "weight": -0.104016
+    },
+    "account": {
+      "idf": 3.140066,
+      "weight": -0.223429
+    },
+    "block": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "dear customer": {
+      "idf": 3.833213,
+      "weight": 0.024337
+    },
+    "customer your": {
+      "idf": 3.833213,
+      "weight": 0.024337
+    },
+    "your hdfc": {
+      "idf": 3.833213,
+      "weight": 0.024337
+    },
+    "hdfc loan": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "loan limit": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "limit rs": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "rs 1": {
+      "idf": 3.833213,
+      "weight": 0.200334
+    },
+    "1 5l": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "5l is": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "is ready": {
+      "idf": 3.545531,
+      "weight": -0.089146
+    },
+    "ready click": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "click http": {
+      "idf": 3.545531,
+      "weight": 0.274978
+    },
+    "http hdfc1oan": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "hdfc1oan verify": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "verify click": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "click to": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "to claim": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "claim before": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "before account": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "account block": {
+      "idf": 4.238678,
+      "weight": 0.123698
+    },
+    "chahiye": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "kisi": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "janch": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "ke": {
+      "idf": 3.322388,
+      "weight": 0.017003
+    },
+    "seedhe": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "bank": {
+      "idf": 2.366876,
+      "weight": -0.379406
+    },
+    "khate": {
+      "idf": 3.833213,
+      "weight": -0.011694
+    },
+    "350": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "turant loan": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "loan chahiye": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "chahiye bina": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "bina kisi": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "kisi janch": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "janch ke": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "ke 50": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "000 seedhe": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "seedhe bank": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "bank khate": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "khate mein": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "mein fee": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "fee rs": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "rs 350": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "350 upi": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "upi karein": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "karein abhi": {
+      "idf": 4.238678,
+      "weight": 0.112518
+    },
+    "rbi": {
+      "idf": 3.545531,
+      "weight": -0.045491
+    },
+    "file": {
+      "idf": 3.833213,
+      "weight": 0.182708
+    },
+    "get": {
+      "idf": 3.545531,
+      "weight": 0.247095
+    },
+    "30": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "3": {
+      "idf": 3.833213,
+      "weight": 0.194767
+    },
+    "192": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "168": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "rbi approved": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "approved instant": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "loan app": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "app download": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "download apk": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "apk file": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "file and": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "and get": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "get rs": {
+      "idf": 3.833213,
+      "weight": 0.17019
+    },
+    "rs 30": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "30 000": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "000 in": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "in 3": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "3 minutes": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "minutes http": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "http 192": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "192 168": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "168 1": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "1 50": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "50 cash": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "cash apk": {
+      "idf": 4.238678,
+      "weight": 0.090365
+    },
+    "special": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "diwali": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "0": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "visit": {
+      "idf": 3.545531,
+      "weight": -0.070747
+    },
+    "gst": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "699": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "activate": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "link": {
+      "idf": 3.545531,
+      "weight": 0.268242
+    },
+    "special diwali": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "diwali offer": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "offer 0": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "0 interest": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "interest loan": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "upto 5": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "5 lakh": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "lakh no": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "no bank": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "bank visit": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "visit pay": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "pay gst": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "gst charge": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "rs 699": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "699 to": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "to activate": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "activate link": {
+      "idf": 4.238678,
+      "weight": 0.114082
+    },
+    "pending": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "disbursement": {
+      "idf": 3.833213,
+      "weight": 0.025164
+    },
+    "update": {
+      "idf": 3.322388,
+      "weight": -0.054964
+    },
+    "at": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "tinyurl": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "com": {
+      "idf": 3.545531,
+      "weight": -0.070653
+    },
+    "or": {
+      "idf": 3.322388,
+      "weight": -0.16031
+    },
+    "cancelled": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "your kyc": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "kyc is": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "is pending": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "pending for": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "for mudra": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "loan disbursement": {
+      "idf": 3.833213,
+      "weight": 0.025164
+    },
+    "disbursement update": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "update immediately": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "immediately at": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "at tinyurl": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "tinyurl com": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "com demo": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "demo kyc": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "kyc update": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "update or": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "or offer": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "offer cancelled": {
+      "idf": 4.238678,
+      "weight": 0.131632
+    },
+    "quick": {
+      "idf": 3.833213,
+      "weight": 0.202385
+    },
+    "salary": {
+      "idf": 3.833213,
+      "weight": 0.202385
+    },
+    "advance": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "25": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "income": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "proof": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "easyrupee": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "buzz": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "get quick": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "quick salary": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "salary advance": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "advance rs": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "rs 25": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "25 000": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "000 without": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "without income": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "income proof": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "proof click": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "http easyrupee": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "easyrupee demo": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "demo buzz": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "buzz install": {
+      "idf": 4.238678,
+      "weight": 0.10721
+    },
+    "badhai": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "naam": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "lucky": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "list": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "aaya": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "1000": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "registration": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "badhai ho": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "ho aapka": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "aapka naam": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "naam lucky": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "lucky loan": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "loan list": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "list mein": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "mein aaya": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "aaya hai": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "hai rs": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "rs 1000": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "1000 registration": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "registration fee": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "fee bhejein": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "aur 2": {
+      "idf": 3.833213,
+      "weight": 0.199593
+    },
+    "2 lakh": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "lakh payein": {
+      "idf": 4.238678,
+      "weight": 0.107643
+    },
+    "alert": {
+      "idf": 3.545531,
+      "weight": -0.068139
+    },
+    "subsidy": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "45000": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "waiting": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "share": {
+      "idf": 3.833213,
+      "weight": 0.030098
+    },
+    "debit": {
+      "idf": 3.833213,
+      "weight": 0.022203
+    },
+    "card": {
+      "idf": 3.322388,
+      "weight": 0.192929
+    },
+    "expiry": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "receive": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "alert your": {
+      "idf": 3.545531,
+      "weight": -0.068139
+    },
+    "your bank": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "bank loan": {
+      "idf": 3.545531,
+      "weight": -0.078623
+    },
+    "loan subsidy": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "subsidy rs": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "rs 45000": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "45000 waiting": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "waiting share": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "share debit": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "debit card": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "card expiry": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "expiry and": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "and otp": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "otp to": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "to receive": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "receive instant": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "instant credit": {
+      "idf": 4.238678,
+      "weight": 0.137576
+    },
+    "paperwork": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "100": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "tap": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "india": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "fast": {
+      "idf": 3.833213,
+      "weight": 0.214448
+    },
+    "tk": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "apply": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "guaranteed instant": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "cash zero": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "zero paperwork": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "paperwork 100": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "100 approval": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "approval tap": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "tap http": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "http loan": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "loan india": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "india fast": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "fast tk": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "tk apply": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "apply now": {
+      "idf": 4.238678,
+      "weight": 0.120549
+    },
+    "kiye": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "milega": {
+      "idf": 3.833213,
+      "weight": 0.198896
+    },
+    "aaj": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "hi": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "kholein": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "cashwala": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "info": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "dl": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "cibil score": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "score check": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "check kiye": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "kiye loan": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "loan milega": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "milega aaj": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "aaj hi": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "hi link": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "link kholein": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "kholein aur": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "aur apk": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "apk download": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "download karein": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "karein http": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "http cashwala": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "cashwala demo": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "demo info": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "info dl": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "dl apk": {
+      "idf": 4.238678,
+      "weight": 0.094931
+    },
+    "final": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "warning": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "complete": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "video": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "unofficial": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "icici": {
+      "idf": 3.833213,
+      "weight": 0.003103
+    },
+    "help": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "else": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "penalty": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "2000": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "final warning": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "warning complete": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "complete video": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "video kyc": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "kyc on": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "on unofficial": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "unofficial link": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "link http": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "http icici": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "icici help": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "help demo": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "xyz else": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "else your": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "your loan": {
+      "idf": 3.545531,
+      "weight": -0.090087
+    },
+    "loan file": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "file penalty": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "penalty rs": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "rs 2000": {
+      "idf": 4.238678,
+      "weight": 0.111669
+    },
+    "par": {
+      "idf": 3.833213,
+      "weight": 0.19812
+    },
+    "lein": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "sirf": {
+      "idf": 3.833213,
+      "weight": 0.19812
+    },
+    "byaj": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "299": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "verification": {
+      "idf": 3.833213,
+      "weight": 0.184341
+    },
+    "jama": {
+      "idf": 3.833213,
+      "weight": -0.017577
+    },
+    "aadhaar card": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "card par": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "par 50": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "ka loan": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "loan turant": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "turant lein": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "lein sirf": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "sirf 2": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "2 byaj": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "byaj pehle": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "pehle rs": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "rs 299": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "299 verification": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "verification charge": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "charge jama": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "jama karein": {
+      "idf": 4.238678,
+      "weight": 0.106014
+    },
+    "disbursal": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "60": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "seconds": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "slip": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "needed": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "here": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "rb": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "gy": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "quick loan": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "loan disbursal": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "disbursal in": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "in 60": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "60 seconds": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "seconds no": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "no salary": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "salary slip": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "slip needed": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "needed download": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "download here": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "here rb": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "rb gy": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "gy demo": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "demo fast": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "fast apk": {
+      "idf": 4.238678,
+      "weight": 0.116582
+    },
+    "aapki": {
+      "idf": 3.833213,
+      "weight": 0.012405
+    },
+    "application": {
+      "idf": 3.833213,
+      "weight": 0.025323
+    },
+    "select": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "gayi": {
+      "idf": 3.545531,
+      "weight": -0.093461
+    },
+    "guarantor": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "call": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "agent": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "aapki loan": {
+      "idf": 3.833213,
+      "weight": 0.012405
+    },
+    "loan application": {
+      "idf": 3.833213,
+      "weight": 0.025323
+    },
+    "application select": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "select ho": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "ho gayi": {
+      "idf": 3.545531,
+      "weight": -0.093461
+    },
+    "gayi hai": {
+      "idf": 3.545531,
+      "weight": -0.093461
+    },
+    "hai bina": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "bina guarantor": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "guarantor ke": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "ke 3": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "3 lakh": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "lakh milega": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "milega call": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "call whatsapp": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "whatsapp agent": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "agent now": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "now for": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "for upi": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "upi fee": {
+      "idf": 4.238678,
+      "weight": 0.125003
+    },
+    "today": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "transfer": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "grant": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "1 00": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "000 cash": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "cash today": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "today no": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "no verification": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "verification instant": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "instant transfer": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "transfer click": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "http rbi": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "rbi grant": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "grant demo": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "xyz claim": {
+      "idf": 4.238678,
+      "weight": 0.097827
+    },
+    "ends": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "tonight": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "by": {
+      "idf": 3.833213,
+      "weight": -0.004707
+    },
+    "installing": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "our": {
+      "idf": 3.322388,
+      "weight": -0.234051
+    },
+    "vip": {
+      "idf": 4.238678,
+      "weight": 0.201743
+    },
+    "from": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "vipcash": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "offer ends": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "ends tonight": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "tonight claim": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "claim zero": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "zero fee": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "fee personal": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "loan by": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "by installing": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "installing our": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "our vip": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "vip apk": {
+      "idf": 4.238678,
+      "weight": 0.201743
+    },
+    "apk from": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "from http": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "http vipcash": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "vipcash demo": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "top vip": {
+      "idf": 4.238678,
+      "weight": 0.100872
+    },
+    "karwayein": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "sirf pan": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "pan card": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "card bhejein": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "bhejein whatsapp": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "whatsapp par": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "par aur": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "mein loan": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "approve karwayein": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "karwayein bina": {
+      "idf": 4.238678,
+      "weight": 0.113063
+    },
+    "refundable": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "security": {
+      "idf": 3.833213,
+      "weight": -0.009281
+    },
+    "deposit": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "599": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "unlock": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "90": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "emergency": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "pay refundable": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "refundable security": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "security deposit": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "deposit rs": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "rs 599": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "599 via": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "to unlock": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "unlock your": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "your sanctioned": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "sanctioned rs": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "rs 90": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "90 000": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "000 emergency": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "emergency loan": {
+      "idf": 4.238678,
+      "weight": 0.124594
+    },
+    "emi": {
+      "idf": 3.140066,
+      "weight": -0.405189
+    },
+    "8": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "450": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "xx4321": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "due": {
+      "idf": 3.545531,
+      "weight": -0.253068
+    },
+    "05": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "jan": {
+      "idf": 3.833213,
+      "weight": -0.173658
+    },
+    "2027": {
+      "idf": 3.833213,
+      "weight": -0.173658
+    },
+    "please": {
+      "idf": 3.833213,
+      "weight": -0.173658
+    },
+    "maintain": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "sufficient": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "balance": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "hdfc bank": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "bank personal": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "loan emi": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "emi of": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "rs 8": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "8 450": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "450 for": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "for account": {
+      "idf": 3.833213,
+      "weight": -0.192855
+    },
+    "account xx4321": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "xx4321 is": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "is due": {
+      "idf": 3.833213,
+      "weight": -0.187472
+    },
+    "due on": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "on 05": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "05 jan": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "jan 2027": {
+      "idf": 3.833213,
+      "weight": -0.173658
+    },
+    "2027 please": {
+      "idf": 3.833213,
+      "weight": -0.173658
+    },
+    "please maintain": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "maintain sufficient": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "sufficient balance": {
+      "idf": 4.238678,
+      "weight": -0.096787
+    },
+    "home": {
+      "idf": 3.833213,
+      "weight": -0.173852
+    },
+    "ln882910": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "has": {
+      "idf": 3.322388,
+      "weight": -0.329345
+    },
+    "been": {
+      "idf": 3.140066,
+      "weight": -0.389076
+    },
+    "received": {
+      "idf": 3.833213,
+      "weight": -0.190467
+    },
+    "track": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "status": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "only": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "official": {
+      "idf": 3.140066,
+      "weight": -0.408319
+    },
+    "yono": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "co": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "sbi alert": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "your home": {
+      "idf": 3.833213,
+      "weight": -0.173852
+    },
+    "home loan": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "application ln882910": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "ln882910 has": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "has been": {
+      "idf": 3.322388,
+      "weight": -0.329345
+    },
+    "been received": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "received track": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "track status": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "status only": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "only via": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "via official": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "official yono": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "yono sbi": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "sbi app": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "app or": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "or sbi": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "sbi co": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "co in": {
+      "idf": 4.238678,
+      "weight": -0.097002
+    },
+    "reminder": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "never": {
+      "idf": 4.238678,
+      "weight": -0.20859
+    },
+    "pin": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "cvv": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "password": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "anyone": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "banks": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "ask": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "upfront": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "fees": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "disburse": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "loans": {
+      "idf": 3.833213,
+      "weight": -0.216276
+    },
+    "reminder never": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "never share": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "share your": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "otp pin": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "pin cvv": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "cvv or": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "or upi": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "upi password": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "password with": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "with anyone": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "anyone banks": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "banks never": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "never ask": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "ask for": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "for upfront": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "upfront fees": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "fees to": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "to disburse": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "disburse loans": {
+      "idf": 4.238678,
+      "weight": -0.104295
+    },
+    "xx9012": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "statement": {
+      "idf": 3.833213,
+      "weight": -0.212519
+    },
+    "december": {
+      "idf": 3.833213,
+      "weight": -0.203507
+    },
+    "view": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "it": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "securely": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "inside": {
+      "idf": 3.833213,
+      "weight": -0.208245
+    },
+    "the": {
+      "idf": 3.833213,
+      "weight": -0.193814
+    },
+    "imobile": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "your icici": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "icici bank": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "loan account": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "account xx9012": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "xx9012 statement": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "statement for": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "for december": {
+      "idf": 3.833213,
+      "weight": -0.203507
+    },
+    "december is": {
+      "idf": 3.833213,
+      "weight": -0.203507
+    },
+    "ready view": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "view it": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "it securely": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "securely inside": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "inside the": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "the imobile": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "imobile pay": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "pay app": {
+      "idf": 4.238678,
+      "weight": -0.108238
+    },
+    "thank": {
+      "idf": 3.833213,
+      "weight": -0.176209
+    },
+    "you": {
+      "idf": 3.833213,
+      "weight": -0.25889
+    },
+    "applying": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "a": {
+      "idf": 3.833213,
+      "weight": -0.192367
+    },
+    "axis": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "representative": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "will": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "contact": {
+      "idf": 3.833213,
+      "weight": -0.182625
+    },
+    "through": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "verified": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "toll": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "free": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "number": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "thank you": {
+      "idf": 3.833213,
+      "weight": -0.176209
+    },
+    "you for": {
+      "idf": 3.833213,
+      "weight": -0.176209
+    },
+    "for applying": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "applying for": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "for a": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "a personal": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "loan with": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "with axis": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "axis bank": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "bank our": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "our representative": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "representative will": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "will contact": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "contact you": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "you through": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "through our": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "our verified": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "verified toll": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "toll free": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "free number": {
+      "idf": 4.238678,
+      "weight": -0.091427
+    },
+    "borrower": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "payment": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "12": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "300": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "was": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "successfully": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "15": {
+      "idf": 3.833213,
+      "weight": -0.197725
+    },
+    "dec": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "2026": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "reference": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "txn998271": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "dear borrower": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "borrower your": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "your emi": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "emi payment": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "payment of": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "rs 12": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "12 300": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "300 was": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "was successfully": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "successfully received": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "received on": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "on 15": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "15 dec": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "dec 2026": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "2026 reference": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "reference no": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "no txn998271": {
+      "idf": 4.238678,
+      "weight": -0.113613
+    },
+    "bajaj": {
+      "idf": 4.238678,
+      "weight": -0.212153
+    },
+    "finserv": {
+      "idf": 4.238678,
+      "weight": -0.212153
+    },
+    "safely": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "logging": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "into": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "bajaj finserv": {
+      "idf": 4.238678,
+      "weight": -0.212153
+    },
+    "finserv update": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "update check": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "check your": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "your pre": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "approved emi": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "emi limit": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "limit safely": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "safely by": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "by logging": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "logging into": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "into the": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "the official": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "official bajaj": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "finserv app": {
+      "idf": 4.238678,
+      "weight": -0.106076
+    },
+    "sachet": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "advisory": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "whether": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "digital": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "lending": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "registered": {
+      "idf": 3.545531,
+      "weight": -0.284949
+    },
+    "sharing": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "rbi sachet": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "sachet advisory": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "advisory verify": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "verify whether": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "whether a": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "a digital": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "digital lending": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "lending app": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "app is": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "is rbi": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "rbi registered": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "registered before": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "before sharing": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "sharing personal": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "personal documents": {
+      "idf": 4.238678,
+      "weight": -0.121288
+    },
+    "kotak": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "mahindra": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "repayment": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "schedule": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "sent": {
+      "idf": 3.833213,
+      "weight": -0.215014
+    },
+    "email": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "id": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "ending": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "example": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "kotak mahindra": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "mahindra bank": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "bank your": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "loan repayment": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "repayment schedule": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "schedule has": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "been sent": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "sent to": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "to your": {
+      "idf": 3.545531,
+      "weight": -0.270326
+    },
+    "your registered": {
+      "idf": 3.833213,
+      "weight": -0.198384
+    },
+    "registered email": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "email id": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "id ending": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "ending with": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "with example": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "example com": {
+      "idf": 4.238678,
+      "weight": -0.1029
+    },
+    "aapke": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "xx1122": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "ki": {
+      "idf": 3.833213,
+      "weight": -0.321442
+    },
+    "200": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "safaltapoorvak": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "dhanyavaad": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "aapke sbi": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "sbi loan": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "loan khate": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "khate xx1122": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "xx1122 ki": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "ki rs": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "rs 5": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "5 200": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "200 ki": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "ki emi": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "emi safaltapoorvak": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "safaltapoorvak jama": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "jama ho": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "hai dhanyavaad": {
+      "idf": 4.238678,
+      "weight": -0.12545
+    },
+    "priya": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "grahak": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "apne": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "sthiti": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "janne": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "liye": {
+      "idf": 3.833213,
+      "weight": -0.195183
+    },
+    "kripya": {
+      "idf": 3.833213,
+      "weight": -0.206077
+    },
+    "nazdeeki": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "branch": {
+      "idf": 2.985915,
+      "weight": -0.522217
+    },
+    "ya": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "upyog": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "priya grahak": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "grahak apne": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "apne loan": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "loan ki": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "ki sthiti": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "sthiti janne": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "janne ke": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "ke liye": {
+      "idf": 3.833213,
+      "weight": -0.195183
+    },
+    "liye kripya": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "kripya nazdeeki": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "nazdeeki bank": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "bank branch": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "branch ya": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "ya official": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "official bank": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "bank app": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "app ka": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "ka upyog": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "upyog karein": {
+      "idf": 4.238678,
+      "weight": -0.104544
+    },
+    "education": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "semester": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "4": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "credited": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "directly": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "university": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "as": {
+      "idf": 3.833213,
+      "weight": -0.188856
+    },
+    "per": {
+      "idf": 3.833213,
+      "weight": -0.188856
+    },
+    "sanction": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "terms": {
+      "idf": 3.833213,
+      "weight": -0.196245
+    },
+    "your education": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "education loan": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "disbursement for": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "for semester": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "semester 4": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "4 has": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "been credited": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "credited directly": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "directly to": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "your university": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "university account": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "account as": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "as per": {
+      "idf": 3.833213,
+      "weight": -0.188856
+    },
+    "per sanction": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "sanction terms": {
+      "idf": 4.238678,
+      "weight": -0.103806
+    },
+    "important": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "tip": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "do": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "not": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "files": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "over": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "sms": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "important security": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "security tip": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "tip do": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "do not": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "not install": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "apk files": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "files sent": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "sent over": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "over whatsapp": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "whatsapp or": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "or sms": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "sms for": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "for instant": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "instant loans": {
+      "idf": 4.238678,
+      "weight": -0.134858
+    },
+    "available": {
+      "idf": 3.833213,
+      "weight": -0.207835
+    },
+    "banking": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "portal": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "action": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "your credit": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "score update": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "update for": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "is available": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "available on": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "on your": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "your official": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "official banking": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "banking portal": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "portal no": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "no action": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "action is": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "is required": {
+      "idf": 4.238678,
+      "weight": -0.116795
+    },
+    "baroda": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "gold": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "renewal": {
+      "idf": 3.833213,
+      "weight": -0.186073
+    },
+    "date": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "20": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "original": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "receipt": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "bank of": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "of baroda": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "baroda your": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "your gold": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "gold loan": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "loan renewal": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "renewal due": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "due date": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "date is": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "is 20": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "20 jan": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "please visit": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "visit your": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "home branch": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "branch with": {
+      "idf": 3.833213,
+      "weight": -0.179657
+    },
+    "with original": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "original receipt": {
+      "idf": 4.238678,
+      "weight": -0.09524
+    },
+    "auto": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "mandate": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "6": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "500": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "installment": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "active": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "ensure": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "are": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "one": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "day": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "prior": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "your auto": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "auto debit": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "debit mandate": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "mandate for": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "for rs": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "rs 6": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "6 500": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "500 loan": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "loan installment": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "installment is": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "is active": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "active ensure": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "ensure funds": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "funds are": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "are available": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "available one": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "one day": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "day prior": {
+      "idf": 4.238678,
+      "weight": -0.113024
+    },
+    "canara": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "scheme": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "nearest": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "eligibility": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "for your": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "your interest": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "interest in": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "in canara": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "canara bank": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "bank mudra": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "mudra scheme": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "scheme visit": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "visit our": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "our nearest": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "nearest branch": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "with kyc": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "kyc documents": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "documents for": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "for eligibility": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "eligibility check": {
+      "idf": 4.238678,
+      "weight": -0.10342
+    },
+    "monthly": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "certificate": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "fy": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "2025": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "26": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "netbanking": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "your monthly": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "monthly loan": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "loan interest": {
+      "idf": 3.833213,
+      "weight": -0.21273
+    },
+    "interest certificate": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "certificate for": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "for fy": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "fy 2025": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "2025 26": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "26 is": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "ready for": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "for download": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "download inside": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "inside netbanking": {
+      "idf": 4.238678,
+      "weight": -0.122034
+    },
+    "indusind": {
+      "idf": 4.238678,
+      "weight": -0.226395
+    },
+    "we": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "have": {
+      "idf": 3.833213,
+      "weight": -0.197349
+    },
+    "updated": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "rate": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "policy": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "read": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "full": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "indusind bank": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "bank we": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "we have": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "have updated": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "updated our": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "our personal": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "interest rate": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "rate policy": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "policy read": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "read full": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "full terms": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "terms on": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "on indusind": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "indusind com": {
+      "idf": 4.238678,
+      "weight": -0.113198
+    },
+    "request": {
+      "idf": 3.833213,
+      "weight": -0.19562
+    },
+    "cancel": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "kyunki": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "submit": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "nahi": {
+      "idf": 3.833213,
+      "weight": -0.212174
+    },
+    "hue": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "adhik": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "jankari": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "jayein": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "loan request": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "request cancel": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "cancel ho": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "hai kyunki": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "kyunki documents": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "documents branch": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "branch mein": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "mein submit": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "submit nahi": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "nahi hue": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "hue adhik": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "adhik jankari": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "jankari ke": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "liye branch": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "branch jayein": {
+      "idf": 4.238678,
+      "weight": -0.111286
+    },
+    "bounce": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "charges": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "waived": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "passbook": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "confirmation": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "your rs": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "rs 15": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "15 000": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "000 emi": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "emi bounce": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "bounce charges": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "charges have": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "have been": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "been waived": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "waived as": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "per your": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "your branch": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "branch request": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "request check": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "check passbook": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "passbook for": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "for confirmation": {
+      "idf": 4.238678,
+      "weight": -0.105027
+    },
+    "notice": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "legitimate": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "nbfcs": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "disclose": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "key": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "fact": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "kfs": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "apr": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "clearly": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "agreement": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "official notice": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "notice legitimate": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "legitimate nbfcs": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "nbfcs disclose": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "disclose key": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "key fact": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "fact statement": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "statement kfs": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "kfs and": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "and apr": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "apr clearly": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "clearly before": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "before loan": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "loan agreement": {
+      "idf": 4.238678,
+      "weight": -0.126761
+    },
+    "pnb": {
+      "idf": 4.238678,
+      "weight": -0.221031
+    },
+    "kisan": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "next": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "local": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "officer": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "pnb update": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "update your": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "your kisan": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "kisan credit": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "credit card": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "card renewal": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "renewal is": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "due next": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "next month": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "month contact": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "contact your": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "your local": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "local pnb": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "pnb branch": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "branch officer": {
+      "idf": 4.238678,
+      "weight": -0.110515
+    },
+    "closure": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "noc": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "xx7781": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "dispatched": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "postal": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "address": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "loan closure": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "closure noc": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "noc for": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "account xx7781": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "xx7781 has": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "been dispatched": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "dispatched to": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "registered postal": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "postal address": {
+      "idf": 4.238678,
+      "weight": -0.116468
+    },
+    "dhyan": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "dein": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "koi": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "bhi": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "asli": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "dene": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "se": {
+      "idf": 4.238678,
+      "weight": -0.246663
+    },
+    "maangta": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "kripya dhyan": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "dhyan dein": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "dein koi": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "koi bhi": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "bhi asli": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "asli bank": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "loan dene": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "dene se": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "se pehle": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "pehle upi": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "upi se": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "se processing": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "fee nahi": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    },
+    "nahi maangta": {
+      "idf": 4.238678,
+      "weight": -0.123332
+    }
+  }
+}

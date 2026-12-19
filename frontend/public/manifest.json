@@ -1,0 +1,16 @@
+{
+  "name": "FinShield Local — Fake Loan & Link Checker",
+  "short_name": "FinShield",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F6F9",
+  "theme_color": "#0F172A",
+  "description": "100% On-Device 20-Language Fake Loan SMS, Link, PDF & Screenshot Inspector",
+  "icons": [
+    {
+      "src": "/shield-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
