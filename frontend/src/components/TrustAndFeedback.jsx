@@ -15,7 +15,6 @@ import {
 } from "lucide-react";
 import modelWeights from "../data/model_weights.json";
 import { getLatestFiveReviews, saveUserReview } from "../db/localDb";
-
 export function TrustMetricsBar({ totalScans }) {
   const stats = [
     { label: "PYTHON_ML_ACCURACY", value: `${modelWeights.metrics.accuracy}%` },
@@ -23,7 +22,6 @@ export function TrustMetricsBar({ totalScans }) {
     { label: "CLOUD_DATA_SENT", value: "0 Bytes" },
     { label: "DEVICE_SCANS_RUN", value: `${totalScans}+` },
   ];
-
   return (
     <section className="w-full bg-[#070D1A] border-b border-slate-800/80">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -37,7 +35,6 @@ export function TrustMetricsBar({ totalScans }) {
     </section>
   );
 }
-
 const FEATURES = [
   { Icon: Globe, title: "20 Regional Languages + Voice", desc: "Explanations & audio readouts across 20 Indian languages so every state user understands clearly." },
   { Icon: Cpu, title: "On-Device Python AI + XAI", desc: "Scikit-learn TF-IDF model runs locally in browser with exact trigger highlighting." },
@@ -52,7 +49,6 @@ const FAQS = [
   { q: "Are suspicious links opened or clicked during scanning?", a: "No. Our engine performs static string & Levenshtein distance checks only—zero HTTP requests are made to any link." },
   { q: "How does it work without internet?", a: "As an Offline-First PWA, the Service Worker caches the app, AI weights, and 20 languages locally on your device." },
 ];
-
 export default function TrustAndFeedback() {
   const [reviews, setReviews] = useState([]);
   const [name, setName] = useState("");
@@ -60,16 +56,13 @@ export default function TrustAndFeedback() {
   const [comment, setComment] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [openFaq, setOpenFaq] = useState(0);
-
   useEffect(() => {
     getLatestFiveReviews().then(setReviews).catch(() => {});
   }, []);
-
   const avgRating =
     reviews.length > 0
       ? (reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length).toFixed(1)
       : "4.8";
-
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!comment.trim()) return;
@@ -82,7 +75,6 @@ export default function TrustAndFeedback() {
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 3000);
   };
-
   return (
     <div className="space-y-10 pt-4">
       {/* 1. 6 Feature Capabilities Grid */}
@@ -103,7 +95,6 @@ export default function TrustAndFeedback() {
           ))}
         </div>
       </section>
-
       {/* 2. Feedback Form + Latest 5 Ratings */}
       <section className="grid grid-cols-1 md:grid-cols-12 gap-6 bg-[#0B1221] border border-slate-800 rounded-2xl p-5 sm:p-6">
         <div className="md:col-span-5 space-y-3">
@@ -148,7 +139,6 @@ export default function TrustAndFeedback() {
             </button>
           </form>
         </div>
-
         <div className="md:col-span-7 space-y-2.5">
           <p className="font-mono text-xs font-bold text-slate-400">RATINGS</p>
           {reviews.map((r, idx) => (
@@ -165,7 +155,6 @@ export default function TrustAndFeedback() {
           ))}
         </div>
       </section>
-
       {/* 3. 3-Question Security FAQ */}
       <section className="space-y-2.5">
         <div className="flex items-center gap-2 mb-2">
