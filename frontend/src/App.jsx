@@ -410,7 +410,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => scannerRef.current?.scrollIntoView({ behavior: "smooth" })}
-              className="px-4 py-2 rounded-lg bg-emerald-500 text-slate-950 text-xs font-bold hover:bg-emerald-400 shadow-[0_0_16px_rgba(16,185,129,0.35)] transition"
+              className="px-4 py-2  hidden sm:inline-flex rounded-lg bg-emerald-500 text-slate-950 text-xs font-bold hover:bg-emerald-400 shadow-[0_0_16px_rgba(16,185,129,0.35)] transition"
             >
               Start Scanning
             </button>
@@ -498,7 +498,7 @@ export default function App() {
       </section>
 
       {/* 3. LIVE DASHBOARD WORKSPACE (WebGuard Dashboard Layout) */}
-      <main ref={scannerRef} className="max-w-7xl w-full mx-auto px-6 sm:px-12 py-8 flex-1 space-y-6">
+      <main ref={scannerRef} className="max-w-7xl w-full mx-auto px-4 sm:px-12 py-8 flex-1 space-y-6">
         {/* 4 Live KPI Cards */}
         <KpiStatsRow history={history} />
 
