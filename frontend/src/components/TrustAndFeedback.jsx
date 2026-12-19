@@ -89,7 +89,7 @@ export default function TrustAndFeedback() {
       <section>
         <div className="flex items-center gap-2 mb-4">
           <ShieldCheck className="w-5 h-5 text-emerald-400" />
-          <h3 className="font-mono text-base font-bold text-white">PLATFORM_CAPABILITIES</h3>
+          <h3 className="font-mono text-base font-bold text-white">Platform Capabilities</h3>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {FEATURES.map(({ Icon, title, desc }, i) => (
@@ -141,7 +141,7 @@ export default function TrustAndFeedback() {
             <button
               type="submit"
               disabled={!comment.trim()}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-500 text-slate-950 font-mono text-xs font-bold hover:bg-emerald-400 disabled:opacity-40 transition"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-500 text-slate-950 font-mono text-xs font-bold hover:bg-emerald-400 hover:scale-[1.03] hover:shadow-[0_0_28px_rgba(16,185,129,0.5)] active:scale-95 disabled:opacity-40 transition"
             >
               <Send className="w-3.5 h-3.5" />
               {submitted ? "RATING_SAVED!" : "SUBMIT_RATING"}
@@ -150,7 +150,7 @@ export default function TrustAndFeedback() {
         </div>
 
         <div className="md:col-span-7 space-y-2.5">
-          <p className="font-mono text-xs font-bold text-slate-400">LATEST_5_COMMUNITY_RATINGS</p>
+          <p className="font-mono text-xs font-bold text-slate-400">RATINGS</p>
           {reviews.map((r, idx) => (
             <div key={r.id ?? idx} className="p-3 rounded-xl bg-[#050A14] border border-slate-800 flex items-start justify-between gap-3">
               <div>
